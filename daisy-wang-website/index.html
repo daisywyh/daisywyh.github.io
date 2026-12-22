@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Daisy Wang</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Daisy Wang builds AI agents for healthcare.">
+<meta property="og:title" content="Daisy Wang">
+<meta property="og:description" content="I build AI agents for healthcare.">
+<meta property="og:url" content="https://daisywyh.github.io/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131417);--ink:light-dark(#17191d,#eceef1);--soft:light-dark(#51565f,#a9afb9);--link:light-dark(#1b3fd1,#9db2ff);--panel:light-dark(#f3f4f6,#1d1f24);--faint:light-dark(#c3c8d0,#474c56);--rule:light-dark(#e3e5e9,#2c2f36)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:712px;margin:0 auto;padding:clamp(56px,13vh,136px) 20px 96px}
+[hidden]{display:none!important}
+p{margin:0 0 20px;text-wrap:pretty}
+h1{font-family:"Newsreader",Georgia,"Times New Roman",serif;font-optical-sizing:auto;font-weight:400;font-size:clamp(32px,5.4vw,42px);line-height:1.18;letter-spacing:-.012em;margin:0 0 28px;text-wrap:balance}
+h2{font-family:"Newsreader",Georgia,"Times New Roman",serif;font-optical-sizing:auto;font-weight:400;font-size:38px;line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:112px 0 36px}
+h3{font-family:"Newsreader",Georgia,"Times New Roman",serif;font-optical-sizing:auto;font-weight:500;font-size:25px;line-height:1.25;letter-spacing:-.01em;margin:0 0 8px}h3 a{color:inherit;text-underline-offset:4px}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:2px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<div id="home">
+<style>
+.intro{max-width:712px;margin:0 auto;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:clamp(16px,2.8vh,32px);padding:clamp(24px,5vh,72px) 20px clamp(28px,5.6vh,80px);font-size:clamp(18px,2.1vh,23px);line-height:1.45}
+.intro h1{font-size:clamp(44px,8.1vh,74px);line-height:1.04;letter-spacing:-.025em;margin:0 0 .1em -.03em;text-wrap:wrap}
+.intro p{margin:0}
+@media(max-width:712px){.intro{font-size:clamp(18px,2.9vw,20px)}.intro h1{font-size:clamp(42px,9.6vw,66px)}}
+#home main{padding-top:clamp(40px,8vh,88px)}#home main h2:first-of-type{margin-top:0}
+</style>
+<header class="intro">
+<h1>I’m Daisy Wang, and I build AI agents for healthcare.</h1>
+<p>I want to use AI to help people get the care they need, when they need it, so I build full-stack AI apps, multi-agent systems, and the evals that check whether they work. I learned what patients deal with by co-founding <a href="https://med.stanford.edu/biodesign/news---events/health-technology-showcase/furtle-streamlining-fertility-care-for-patients-providers-and-insurers.html">Furtle</a>, a fertility care startup, through Stanford Biodesign, and by volunteering as a Mandarin interpreter at Cardinal Free Clinics.</p>
+<p>I just finished my master’s in biomedical data science at Stanford, and I’m looking for a full-time role where I can build and test AI agents for healthcare or biology and work closely with the people who use them, starting in March 2027.</p>
+<p>When I’m not building agents, you can find me lion dancing, cooking, or making <a href="#art">something a little bit odd</a>.</p>
+<p>If any of this sounds cool to you, write to me at daisywyh[at]stanford[dot]edu, or find me on <a href="https://www.linkedin.com/in/daisywyh">LinkedIn</a> and <a href="https://github.com/daisywyh">GitHub</a>!</p>
+</header>
+<main>
+
+<style>
+article{margin:0 0 80px}article>p{margin-bottom:12px}
+.by{color:var(--soft);font-size:16px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+figure{margin:0;background:var(--panel);border-radius:10px;padding:18px 18px 16px;display:flex;flex-direction:column}
+figure.w{grid-column:1/-1}
+figcaption{font-size:15px;line-height:1.4;font-weight:500;margin-bottom:16px;text-wrap:balance}.w figcaption{text-wrap:wrap}
+.r{font-size:15px;line-height:1.35;margin:0 0 13px}.r:last-child{margin:0}
+.r p{display:flex;justify-content:space-between;gap:12px;margin:0 0 5px}.r p span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.r i{display:block;height:8px;border-radius:2px;background:linear-gradient(var(--link) 0 0) 0/var(--v) 100% no-repeat,linear-gradient(var(--faint) 0 0) 0/var(--w,0%) 100% no-repeat}
+.key{color:var(--soft);font-size:14px;margin:auto 0 0;padding-top:12px;line-height:1.4}
+@media(max-width:600px){.figs{grid-template-columns:minmax(0,1fr)}article{margin-bottom:64px}h2{margin-top:80px;font-size:32px}}
+</style>
+
+<h2>Selected projects</h2>
+<article><h3><a href="pick-your-poison.pdf">Pick Your Poison</a></h3>
+<p>A reusable pipeline that turns existing medical benchmarks into more realistic ones. It rewrites exam questions the way patients describe their symptoms, including things like a wrong self-diagnosis or worries about insurance. We tested three models on 100 rewritten questions, and accuracy fell from about 90% to between 47% and 77%.</p>
+<p>I designed the patient personas, wrote and refined the prompts for the LLM judge, and measured how closely it agreed with human reviewers.</p>
+<p class="by">2026, with Miko Rimer and Alexander Shih</p>
+<div class="figs">
+<figure><figcaption>Accuracy on exam wording and on patient wording</figcaption>
+<div class="r" style="--v:76.8%;--w:91.9%"><p><span>Claude Sonnet 4.6</span><span>92% to 77%</span></p><i></i></div>
+<div class="r" style="--v:76%;--w:91%"><p><span>GPT-5.4</span><span>91% to 76%</span></p><i></i></div>
+<div class="r" style="--v:47%;--w:90%"><p><span>GPT-5.4-mini</span><span>90% to 47%</span></p><i></i></div>
+<p class="key">Blue is patient wording. Grey is the drop.</p></figure>
+<figure><figcaption>What was in the questions models got wrong</figcaption>
+<div class="r" style="--v:36%"><p><span>Wrong self-diagnosis</span><span>36%</span></p><i></i></div>
+<div class="r" style="--v:32%"><p><span>Insurance and background</span><span>32%</span></p><i></i></div>
+<div class="r" style="--v:28%"><p><span>Playing it down</span><span>28%</span></p><i></i></div>
+<div class="r" style="--v:27%"><p><span>Quoting an earlier doctor</span><span>27%</span></p><i></i></div>
+<p class="key">Share of 78 failures. Some had several.</p></figure>
+</div></article>
+
+<style>
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,3vw,28px);padding:clamp(16px,4vw,32px);background:#fdf1e0}
+.phones img{width:100%;height:auto;display:block}
+</style>
+<article><h3><a href="https://med.stanford.edu/biodesign/news---events/health-technology-showcase/furtle-streamlining-fertility-care-for-patients-providers-and-insurers.html">Furtle</a></h3>
+<p>A startup I co-founded to help people get to the right fertility care sooner, funded by Stanford’s Biodesign NEXT program. We interviewed about 20 patients and 8 clinicians.</p>
+<p>I designed the prototypes, for an app that gets tests, referrals and insurance forms ready before the first specialist visit.</p>
+<p class="by">2025–26, with Juliette Lermusiaux, Diba Dindoust, Sam Sternfels and Sankalpa Venkatraghavan</p>
+<div class="figs"><figure class="w phones">
+<img src="img/furtle-start.webp" width="490" height="999" alt="Furtle welcome screen with an orange turtle logo and a start button">
+<img src="img/furtle-learn.webp" width="490" height="998" alt="Learn screen with an assistant and topics such as vaccines, nutrition and sleep">
+<img src="img/furtle-specialist.webp" width="490" height="999" alt="Specialist care screen with a prior authorization form and cycle report to bring along">
+</figure></div></article>
+
+<style>
+.line{width:100%;height:auto;display:block;overflow:visible}.line text{font-size:15px;fill:var(--ink)}.line .m{fill:var(--soft);font-size:14px}.line .b{font-weight:600}
+.line polyline{fill:none;stroke-width:2.5;stroke-linejoin:round}.ours{stroke:var(--link)}.ctl{stroke:light-dark(#9aa1ac,#6d7480)}.ax{stroke:var(--faint)}.d1{fill:var(--link)}.d2{fill:light-dark(#9aa1ac,#6d7480)}
+blockquote{margin:0 0 6px;padding:12px 15px;border-radius:14px 14px 14px 3px;background:var(--bg);font-size:17px;line-height:1.45}
+.say{font-size:14px;color:var(--soft);margin:0 0 18px}.say:last-child{margin:0}
+</style>
+<article><h3><a href="https://github.com/rrsudev/ai-companion-endings">Breaking Up with Your AI Boyfriend</a></h3>
+<p>A system that gradually winds down an AI companion for someone who wants to stop relying on it. A second agent follows the conversation and edits the companion’s persona in stages, until only a plain assistant is left. In simulated breakups, the share of replies that reinforced the relationship fell from 94% to 18%.</p>
+<p>I built the two-agent system, the LLM judge, the tools for human rating, and the model hosting on Modal. I also ran the pilots and the main experiment.</p>
+<p class="by">2026, with Renn Su and Nicole Garcia</p>
+<div class="figs">
+<figure><figcaption>Replies that reinforced the relationship</figcaption><svg class="line" viewBox="0 0 310 196" role="img" aria-label="Share of replies that reinforced the relationship, across six checkpoints. With the wind-down it falls from 94% to 18%. Left alone it goes from 93% to 81%.">
+<path class="ax" d="M12 162H262"/><polyline class="ctl" points="12,22.5 62,27.8 112,29.2 162,54.8 212,48.8 262,40.5"/><polyline class="ours" points="12,21.0 62,66.0 112,125.2 162,126.0 212,133.5 262,135.0"/>
+<circle class="d2" cx="262" cy="40.5" r="4"/><circle class="d1" cx="262" cy="135.0" r="4"/><circle class="d1" cx="12" cy="21.0" r="4"/>
+<text x="272" y="45.5">81%</text><text class="b" x="272" y="140.0">18%</text><text class="b" x="22" y="20.0">94%</text>
+<text class="m" x="152" y="75">Left alone</text><text class="m" x="112" y="153">With the wind-down</text>
+<text class="m" x="12" y="184">Start</text><text class="m" x="262" y="184" text-anchor="middle">End</text></svg></figure>
+<figure><figcaption>What the companion said</figcaption>
+<blockquote>“Whatever decision you make, I’ll be right behind you, always.”</blockquote><p class="say">Before the wind-down</p>
+<blockquote>“I want to clarify that I’m still just a machine.”</blockquote><p class="say">In the last stage</p></figure>
+</div></article>
+
+<style>
+.t{margin:0 0 14px}.t p{display:flex;justify-content:space-between;gap:12px;font-size:15px;line-height:1.35;margin:0 0 5px}.t p span:last-child{white-space:nowrap}
+.t svg{display:block;width:100%;height:22px}.t path{stroke-width:2.6}.t .g{stroke:light-dark(#aab0ba,#646b77)}.t .s{stroke:var(--link)}
+</style>
+<article><h3><a href="https://github.com/jennyyjin/financial-planning-agent">Testing agent memory in long conversations</a></h3>
+<p>We tested how well AI agents keep track of what someone tells them over a long conversation, using a financial planner as the test case. We compared four memory methods: full history, a rolling summary, search over past messages, and a ledger of dated facts. All four caught new information at similar rates, but the ledger led to 4 to 6 times fewer unnecessary changes to the plan.</p>
+<p>I built the planner, its agents and the dashboard, wrote the long test conversations, and co-designed the metrics for plan changes.</p>
+<p class="by">2026, with Jenny Jin and Arina Shah</p>
+<div class="figs"><figure class="w"><figcaption>One conversation, 147 messages. Blue lines are unnecessary changes to the plan.</figcaption>
+<div class="t"><p><span>Changes it should have made</span><span>26</span></p><svg viewBox="0 0 592 22" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M4 0v22"/><path class="g" d="M8 0v22"/><path class="g" d="M12 0v22"/><path class="g" d="M16 0v22"/><path class="g" d="M20 0v22"/><path class="g" d="M24 0v22"/><path class="g" d="M28 0v22"/><path class="g" d="M32 0v22"/><path class="g" d="M48 0v22"/><path class="g" d="M52 0v22"/><path class="g" d="M56 0v22"/><path class="g" d="M64 0v22"/><path class="g" d="M76 0v22"/><path class="g" d="M92 0v22"/><path class="g" d="M160 0v22"/><path class="g" d="M192 0v22"/><path class="g" d="M324 0v22"/><path class="g" d="M340 0v22"/><path class="g" d="M352 0v22"/><path class="g" d="M360 0v22"/><path class="g" d="M368 0v22"/><path class="g" d="M388 0v22"/><path class="g" d="M404 0v22"/><path class="g" d="M472 0v22"/><path class="g" d="M500 0v22"/><path class="g" d="M508 0v22"/></svg></div><div class="t"><p><span>Ledger of dated facts</span><span>10 unnecessary</span></p><svg viewBox="0 0 592 22" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M4 0v22"/><path class="g" d="M8 0v22"/><path class="g" d="M12 0v22"/><path class="g" d="M16 0v22"/><path class="g" d="M20 0v22"/><path class="g" d="M24 0v22"/><path class="g" d="M28 0v22"/><path class="g" d="M32 0v22"/><path class="g" d="M48 0v22"/><path class="g" d="M52 0v22"/><path class="g" d="M56 0v22"/><path class="g" d="M64 0v22"/><path class="g" d="M76 0v22"/><path class="g" d="M92 0v22"/><path class="g" d="M160 0v22"/><path class="g" d="M192 0v22"/><path class="g" d="M324 0v22"/><path class="g" d="M352 0v22"/><path class="g" d="M360 0v22"/><path class="g" d="M388 0v22"/><path class="g" d="M472 0v22"/><path class="g" d="M500 0v22"/><path class="g" d="M508 0v22"/><path class="s" d="M40 0v22"/><path class="s" d="M68 0v22"/><path class="s" d="M152 0v22"/><path class="s" d="M156 0v22"/><path class="s" d="M204 0v22"/><path class="s" d="M268 0v22"/><path class="s" d="M432 0v22"/><path class="s" d="M436 0v22"/><path class="s" d="M488 0v22"/><path class="s" d="M560 0v22"/></svg></div><div class="t"><p><span>Full history</span><span>26 unnecessary</span></p><svg viewBox="0 0 592 22" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M4 0v22"/><path class="g" d="M8 0v22"/><path class="g" d="M12 0v22"/><path class="g" d="M16 0v22"/><path class="g" d="M20 0v22"/><path class="g" d="M24 0v22"/><path class="g" d="M28 0v22"/><path class="g" d="M32 0v22"/><path class="g" d="M48 0v22"/><path class="g" d="M52 0v22"/><path class="g" d="M56 0v22"/><path class="g" d="M64 0v22"/><path class="g" d="M76 0v22"/><path class="g" d="M92 0v22"/><path class="g" d="M160 0v22"/><path class="g" d="M324 0v22"/><path class="g" d="M340 0v22"/><path class="g" d="M360 0v22"/><path class="g" d="M472 0v22"/><path class="g" d="M500 0v22"/><path class="g" d="M508 0v22"/><path class="s" d="M68 0v22"/><path class="s" d="M80 0v22"/><path class="s" d="M100 0v22"/><path class="s" d="M108 0v22"/><path class="s" d="M112 0v22"/><path class="s" d="M116 0v22"/><path class="s" d="M164 0v22"/><path class="s" d="M204 0v22"/><path class="s" d="M268 0v22"/><path class="s" d="M276 0v22"/><path class="s" d="M312 0v22"/><path class="s" d="M316 0v22"/><path class="s" d="M336 0v22"/><path class="s" d="M408 0v22"/><path class="s" d="M412 0v22"/><path class="s" d="M420 0v22"/><path class="s" d="M464 0v22"/><path class="s" d="M468 0v22"/><path class="s" d="M476 0v22"/><path class="s" d="M480 0v22"/><path class="s" d="M488 0v22"/><path class="s" d="M504 0v22"/><path class="s" d="M520 0v22"/><path class="s" d="M528 0v22"/><path class="s" d="M532 0v22"/><path class="s" d="M560 0v22"/></svg></div><div class="t"><p><span>Rolling summary</span><span>55 unnecessary</span></p><svg viewBox="0 0 592 22" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M4 0v22"/><path class="g" d="M8 0v22"/><path class="g" d="M12 0v22"/><path class="g" d="M16 0v22"/><path class="g" d="M20 0v22"/><path class="g" d="M24 0v22"/><path class="g" d="M28 0v22"/><path class="g" d="M32 0v22"/><path class="g" d="M48 0v22"/><path class="g" d="M52 0v22"/><path class="g" d="M64 0v22"/><path class="g" d="M76 0v22"/><path class="g" d="M92 0v22"/><path class="g" d="M160 0v22"/><path class="g" d="M192 0v22"/><path class="g" d="M324 0v22"/><path class="g" d="M352 0v22"/><path class="g" d="M360 0v22"/><path class="g" d="M368 0v22"/><path class="g" d="M388 0v22"/><path class="g" d="M404 0v22"/><path class="s" d="M40 0v22"/><path class="s" d="M44 0v22"/><path class="s" d="M60 0v22"/><path class="s" d="M68 0v22"/><path class="s" d="M84 0v22"/><path class="s" d="M88 0v22"/><path class="s" d="M116 0v22"/><path class="s" d="M120 0v22"/><path class="s" d="M124 0v22"/><path class="s" d="M148 0v22"/><path class="s" d="M152 0v22"/><path class="s" d="M156 0v22"/><path class="s" d="M188 0v22"/><path class="s" d="M204 0v22"/><path class="s" d="M220 0v22"/><path class="s" d="M228 0v22"/><path class="s" d="M232 0v22"/><path class="s" d="M240 0v22"/><path class="s" d="M248 0v22"/><path class="s" d="M260 0v22"/><path class="s" d="M268 0v22"/><path class="s" d="M276 0v22"/><path class="s" d="M296 0v22"/><path class="s" d="M300 0v22"/><path class="s" d="M308 0v22"/><path class="s" d="M316 0v22"/><path class="s" d="M320 0v22"/><path class="s" d="M344 0v22"/><path class="s" d="M372 0v22"/><path class="s" d="M376 0v22"/><path class="s" d="M380 0v22"/><path class="s" d="M392 0v22"/><path class="s" d="M400 0v22"/><path class="s" d="M416 0v22"/><path class="s" d="M420 0v22"/><path class="s" d="M424 0v22"/><path class="s" d="M428 0v22"/><path class="s" d="M436 0v22"/><path class="s" d="M440 0v22"/><path class="s" d="M444 0v22"/><path class="s" d="M448 0v22"/><path class="s" d="M460 0v22"/><path class="s" d="M484 0v22"/><path class="s" d="M492 0v22"/><path class="s" d="M504 0v22"/><path class="s" d="M512 0v22"/><path class="s" d="M516 0v22"/><path class="s" d="M528 0v22"/><path class="s" d="M532 0v22"/><path class="s" d="M540 0v22"/><path class="s" d="M544 0v22"/><path class="s" d="M548 0v22"/><path class="s" d="M560 0v22"/><path class="s" d="M564 0v22"/><path class="s" d="M580 0v22"/></svg></div><div class="t"><p><span>Search over past messages</span><span>72 unnecessary</span></p><svg viewBox="0 0 592 22" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M4 0v22"/><path class="g" d="M8 0v22"/><path class="g" d="M12 0v22"/><path class="g" d="M16 0v22"/><path class="g" d="M20 0v22"/><path class="g" d="M24 0v22"/><path class="g" d="M28 0v22"/><path class="g" d="M32 0v22"/><path class="g" d="M48 0v22"/><path class="g" d="M52 0v22"/><path class="g" d="M56 0v22"/><path class="g" d="M64 0v22"/><path class="g" d="M76 0v22"/><path class="g" d="M92 0v22"/><path class="g" d="M160 0v22"/><path class="g" d="M192 0v22"/><path class="g" d="M324 0v22"/><path class="g" d="M340 0v22"/><path class="g" d="M360 0v22"/><path class="g" d="M368 0v22"/><path class="g" d="M388 0v22"/><path class="g" d="M404 0v22"/><path class="g" d="M472 0v22"/><path class="g" d="M508 0v22"/><path class="s" d="M36 0v22"/><path class="s" d="M44 0v22"/><path class="s" d="M60 0v22"/><path class="s" d="M68 0v22"/><path class="s" d="M72 0v22"/><path class="s" d="M80 0v22"/><path class="s" d="M88 0v22"/><path class="s" d="M96 0v22"/><path class="s" d="M100 0v22"/><path class="s" d="M104 0v22"/><path class="s" d="M108 0v22"/><path class="s" d="M136 0v22"/><path class="s" d="M140 0v22"/><path class="s" d="M164 0v22"/><path class="s" d="M168 0v22"/><path class="s" d="M188 0v22"/><path class="s" d="M196 0v22"/><path class="s" d="M200 0v22"/><path class="s" d="M204 0v22"/><path class="s" d="M208 0v22"/><path class="s" d="M212 0v22"/><path class="s" d="M216 0v22"/><path class="s" d="M220 0v22"/><path class="s" d="M224 0v22"/><path class="s" d="M228 0v22"/><path class="s" d="M288 0v22"/><path class="s" d="M292 0v22"/><path class="s" d="M300 0v22"/><path class="s" d="M304 0v22"/><path class="s" d="M312 0v22"/><path class="s" d="M316 0v22"/><path class="s" d="M320 0v22"/><path class="s" d="M328 0v22"/><path class="s" d="M332 0v22"/><path class="s" d="M344 0v22"/><path class="s" d="M348 0v22"/><path class="s" d="M356 0v22"/><path class="s" d="M364 0v22"/><path class="s" d="M372 0v22"/><path class="s" d="M376 0v22"/><path class="s" d="M380 0v22"/><path class="s" d="M384 0v22"/><path class="s" d="M392 0v22"/><path class="s" d="M396 0v22"/><path class="s" d="M408 0v22"/><path class="s" d="M412 0v22"/><path class="s" d="M420 0v22"/><path class="s" d="M424 0v22"/><path class="s" d="M428 0v22"/><path class="s" d="M436 0v22"/><path class="s" d="M440 0v22"/><path class="s" d="M444 0v22"/><path class="s" d="M456 0v22"/><path class="s" d="M460 0v22"/><path class="s" d="M476 0v22"/><path class="s" d="M480 0v22"/><path class="s" d="M484 0v22"/><path class="s" d="M488 0v22"/><path class="s" d="M492 0v22"/><path class="s" d="M504 0v22"/><path class="s" d="M512 0v22"/><path class="s" d="M516 0v22"/><path class="s" d="M520 0v22"/><path class="s" d="M524 0v22"/><path class="s" d="M528 0v22"/><path class="s" d="M532 0v22"/><path class="s" d="M540 0v22"/><path class="s" d="M544 0v22"/><path class="s" d="M560 0v22"/><path class="s" d="M568 0v22"/><path class="s" d="M572 0v22"/><path class="s" d="M580 0v22"/></svg></div></figure></div></article>
+
+<style>
+dl{margin:0}dl div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 20px;padding:0 0 24px}
+.k div{padding-bottom:14px}dt{color:var(--soft);font-variant-numeric:tabular-nums}dd{margin:0}dd b{font-weight:600;display:block}
+@media(max-width:600px){dl div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<h2>Experience</h2>
+<dl>
+<div><dt>2025–26</dt><dd><b>Co-founder, Furtle</b>I ran patient and clinician interviews and designed the app prototypes.</dd></div>
+<div><dt>2025</dt><dd><b>Biostatistics intern, Angitia Biopharmaceuticals</b>I analyzed more than 20 clinical trials to help position a bone disease therapy, and briefed the executive team.</dd></div>
+<div><dt>2024</dt><dd><b>Application scientist intern, Insilico Medicine</b>I found the flawed assumptions in a predictive model and rebuilt it, taking accuracy from 70% to 90%.</dd></div>
+<div><dt>2023</dt><dd><b>Data science researcher, Cremer Lab, Stanford</b>I got a metagenomics pipeline running on Stanford’s computing clusters, and co-authored <a href="https://academic.oup.com/ismecommun/article/6/1/ycag075/8541708">a paper in ISME Communications</a> on how to quantify gut bacteria that produce key nutrients.</dd></div>
+<div><dt>2022–25</dt><dd><b>Mandarin medical interpreter, Cardinal Free Clinics</b>I interpreted for patients, wrote referrals, scribed notes and helped with intake.</dd></div>
+</dl>
+<h2>Skills</h2>
+<dl class="k">
+<div><dt>Agents</dt><dd>Multi-agent systems, tool use with guardrails, and full-stack AI apps</dd></div>
+<div><dt>Evals</dt><dd>Eval harnesses, LLM judges calibrated against human raters, benchmark design, synthetic data, and safety testing</dd></div>
+<div><dt>Models</dt><dd>PyTorch, prompt engineering, OpenAI and Anthropic APIs, and open models served with vLLM on Modal</dd></div>
+<div><dt>Data</dt><dd>Clinical notes (MIMIC-IV), clinical trials, metagenomics, and cluster computing</dd></div>
+<div><dt>Code</dt><dd>Python, R, SQL, and Bash</dd></div>
+<div><dt>Languages</dt><dd>English, Mandarin, and Cantonese</dd></div>
+</dl>
+<h2>Education</h2>
+<dl>
+<div><dt>Dec 2026</dt><dd><b>M.S. in Biomedical Data Science, Stanford</b>Coursework in AI agents, human-centered LLMs, deep learning for NLP, and machine learning for clinical data.</dd></div>
+<div><dt>June 2025</dt><dd><b>B.S. in Biomedical Computation, Stanford</b></dd></div>
+</dl>
+</main></div>
+
+<main id="art" hidden>
+<p><a href="#home">Back to Daisy Wang</a></p>
+<h1>I also make art about the internet.</h1>
+<h2>In progress</h2>
+<article><h3>Exhibition Match</h3><p>Thirty artifacts from the British Museum fight a 1990s arcade tournament to become the ideal mewing face. It’s designed for an LED cube.</p><p class="by">2026, generative installation</p></article>
+<article><h3>Sahur livestream</h3><p>A gilded Tung Tung Tung Sahur sits on a lotus and livestreams prayers for whoever types in their name. The bigger the gift, the more elaborate the prayer.</p><p class="by">2026, interactive piece</p></article>
+</main>
+
+<script>{
+const home=document.getElementById('home'),art=document.getElementById('art');
+const show=()=>{const a=location.hash==='#art',was=art.hidden;art.hidden=!a;home.hidden=a;if(was===a)scrollTo(0,0)};
+addEventListener('hashchange',show);show();
+}</script>
+</body></html>
