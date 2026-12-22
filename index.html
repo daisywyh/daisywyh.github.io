@@ -148,7 +148,14 @@ dl{margin:0}dl div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 
 <div><dt>Dec 2026</dt><dd><b>M.S. in Biomedical Data Science, Stanford</b>Coursework in AI agents, human-centered LLMs, deep learning for NLP, and machine learning for clinical data.</dd></div>
 <div><dt>June 2025</dt><dd><b>B.S. in Biomedical Computation, Stanford</b></dd></div>
 </dl>
-</main></div>
+</main>
+<style>
+.cat{max-width:712px;margin:-40px auto 0;padding:0 20px;overflow:hidden}
+.cat img{display:block;width:min(320px,75%);height:auto;margin-left:auto;transform:translateY(100%);transition:transform .7s cubic-bezier(.3,1.35,.5,1);filter:drop-shadow(0 0 1px light-dark(#0000,#fff)) drop-shadow(0 0 1px light-dark(#0000,#fff))}
+.cat.in img{transform:translateY(28%)}
+</style>
+<div class="cat"><img src="img/meow-cat.webp" width="720" height="530" loading="lazy" alt="Hand-drawn orange cat saying meow"></div>
+</div>
 
 <main id="art" hidden>
 <p><a href="#home">Back to Daisy Wang</a></p>
@@ -162,5 +169,7 @@ dl{margin:0}dl div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 
 const home=document.getElementById('home'),art=document.getElementById('art');
 const show=()=>{const a=location.hash==='#art',was=art.hidden;art.hidden=!a;home.hidden=a;if(was===a)scrollTo(0,0)};
 addEventListener('hashchange',show);show();
+const cat=document.querySelector('.cat');
+new IntersectionObserver(([e])=>cat.classList.toggle('in',e.isIntersecting),{threshold:.5}).observe(cat);
 }</script>
 </body></html>
