@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Daisy Wang’s art wall</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Art, games and lion dancing by Daisy Wang. Feed the cat.">
+<meta property="og:title" content="Daisy Wang’s art wall"><meta property="og:description" content="Art, games and lion dancing. Feed the cat."><meta property="og:url" content="https://daisywyh.github.io/art/"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+@font-face{font-family:Litoff;src:url(font/LitoffTapeFilled-Regular.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--wall:#ffffff;--ink:#14161a;--tape:#1668e3}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 15px/1.55 "IBM Plex Mono",ui-monospace,Menlo,monospace;overflow:hidden;transition:background .25s}
+a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#wall{position:relative;height:100svh;--u:min(1vw,1.9vh);overflow:hidden}
+h1{position:absolute;inset:0 0 8svh;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*.9);pointer-events:none}
+h1 span{display:flex;gap:calc(var(--u)*.5)}
+h1 img{height:calc(var(--u)*14.2);width:auto;display:block}
+.cut{position:absolute;border:0;padding:0;background:none;cursor:grab;touch-action:none;transform:translate(-50%,-50%) rotate(var(--r));transition:transform .18s ease-out;-webkit-user-select:none;user-select:none}
+.cut img{display:block;width:100%;height:auto;pointer-events:none;filter:drop-shadow(0 3px 5px rgb(20 22 26/.24))}
+.cut:hover,.cut:focus-visible{transform:translate(-50%,-50%) rotate(calc(var(--r)*-.4)) scale(1.05)}
+.cut.drag{cursor:grabbing;transition:none}
+.cut b{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(calc(var(--r)*.4));background:#fff;padding:3px 9px;font-weight:500;font-size:14px;white-space:nowrap;opacity:0;pointer-events:none}
+@media(hover:hover){.cut:hover b{opacity:1}}.cut:focus-visible b{opacity:1}.cut.drag b{opacity:0}
+.note{position:absolute;margin:0;z-index:0}
+.tl{left:20px;top:16px}.bl{left:20px;bottom:14px;font-size:13px}
+@media(max-aspect-ratio:9/10){#wall{--u:min(2.05vw,1.08vh)}h1{inset:0}h1 img{height:calc(var(--u)*10.8)}.bl{bottom:auto;top:42px}}
+h1 i{position:relative;display:block;pointer-events:auto}h1 i img+img{position:absolute;left:50%;top:0;translate:-50% 0;max-width:none;opacity:0}h1 i:hover img{opacity:0}h1 i:hover img+img{opacity:1}
+</style></head><body>
+
+<div id="wall">
+<p class="note tl"><a href="../">Back to the serious site</a></p>
+<h1 aria-label="Daisy Wang"></h1>
+<p class="note bl">Made with <a href="https://litoffstudios.com">Litoff Painters Tape</a> and <a href="https://playhtml.fun">playhtml</a></p>
+</div>
+
+<style>
+dialog{border:0;padding:0;background:none;color:var(--ink);width:min(920px,calc(100vw - 32px));max-width:none;max-height:none;margin:auto;overflow:visible}
+dialog::backdrop{background:rgb(20 22 26/.38)}
+.sheet{position:relative}
+.sheet>.strip{position:absolute;left:50%;top:-24px;width:170px;transform:translateX(-50%) rotate(-3deg);z-index:2;pointer-events:none}
+.card{background:#fff;padding:38px 34px 18px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px 32px;box-shadow:0 14px 40px rgb(20 22 26/.28);max-height:calc(100svh - 76px);overflow-y:auto;overscroll-behavior:contain}
+.pic{align-self:center}.pic img{max-width:100%;max-height:min(56vh,540px);width:auto;height:auto;display:block;margin:auto;filter:drop-shadow(0 4px 7px rgb(20 22 26/.25))}
+.txt{align-self:center}
+h2{font:400 clamp(30px,4.2vw,48px)/1 Litoff,"IBM Plex Mono",monospace;color:var(--tape);margin:0 36px 14px 0;text-transform:uppercase;text-wrap:balance}h2:focus-visible{outline:0}
+.txt p{margin:0 0 12px}.meta{font-weight:500}.meta:empty,.wide:empty{display:none}
+.txt dl{margin:16px 0 0;font-size:14px}.txt dl div{margin:0 0 7px}.txt dt,.txt dd{display:inline;margin:0}.txt dt{font-weight:500}.txt dt:not(:empty)::after{content:": "}
+.wide,.nav{grid-column:1/-1}
+.wide{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;min-width:0}
+.row{display:flex;gap:12px}
+.row>*{flex:var(--a) 1 0;min-width:0;aspect-ratio:var(--a);display:block;border:0;object-fit:cover;background:var(--ink) center/cover}
+.row a{color:#fff;text-decoration:none;display:grid;place-content:center;justify-items:center;gap:12px;text-align:center;font-size:14px;padding:0 12px}
+.row a::before{content:"";width:62px;height:44px;border-radius:10px;background:var(--tape) no-repeat 54% 50%/18px 20px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 20'%3E%3Cpath d='M0 0 18 10 0 20Z' fill='%23fff'/%3E%3C/svg%3E");transition:scale .15s}
+.row a:hover::before{scale:1.15}
+.play{aspect-ratio:8/5;width:min(100%,(100svh - 236px)*1.6);border:0;display:block;margin:auto;background:#2a2420}
+.thumbs{display:none}@media(pointer:coarse){.thumbs{display:block}}
+.card.solo{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:30px}.card.solo .txt{align-self:start}.card.solo .txt p{margin:0;font-size:14px}
+@media(max-height:500px){.card.solo{padding:8px;max-height:calc(100svh - 8px)}.card.solo .txt,.card.solo .nav,.sheet:has(.solo) .strip{display:none}.play{width:min(100%,(100svh - 24px)*1.6)}}
+.x{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;background:#fff;font-size:26px;line-height:1;cursor:pointer;z-index:3}
+.nav{display:flex;gap:18px}.nav button{border:0;background:none;padding:10px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@media(max-width:700px){.card{grid-template-columns:minmax(0,1fr);gap:18px;padding:34px 20px 12px}.card.solo{padding:30px 8px 8px}.card.solo .txt,.card.solo .nav{padding:0 12px}.pic img{max-height:36vh}.row{flex-direction:column}.row>*{flex:none;width:100%}}
+
+</style>
+<dialog id="dlg" aria-labelledby="dt"><div class="sheet">
+<img class="strip" src="img/tape.webp" alt="">
+<div class="card" id="card">
+<div class="pic"><img id="di" alt=""></div>
+<div class="txt"><h2 id="dt" tabindex="-1" autofocus></h2><p class="meta" id="dm"></p><div id="db"></div></div>
+<div class="wide" id="dw"></div>
+<div class="nav"><button id="prev">Previous</button><button id="next">Next</button></div>
+</div>
+<button class="x" id="cl" aria-label="Close">×</button>
+</div></dialog>
+
+<script>{
+const $=i=>document.getElementById(i),wall=$('wall'),h1=wall.querySelector('h1');
+// pos: [x%, y%, width in u, tilt]. w = wide screens, m = phones
+const P=[
+{id:'cube',t:'Exhibition Match',m:'',src:'img/cube.webp',alt:'Four-sided LED cube showing a pixelated boxing match between two museum heads, with the title Mog Off',
+ w:[88,24,20,3],p:[75,18.5,20,3],
+ b:['Exhibition Match is a commentary on the performance and commodification of masculinity in modern culture. Artifacts from the British Museum fight in a 90s-style fighting game, slowly morphing into masculine ideals from the age of ‘looksmaxxing’. The work explores systems with the authority to assign value, whether historical significance or physical beauty. When masculinity becomes an optimization function, who is left to appreciate the performance? What does it actually mean to win?'],
+ d:[['','Winner of the <a href="https://nodefoundation.com/program/hackathon">Human in the Loop Hackathon</a>, Generative Art Track'],['Tools and materials','TouchDesigner, 3D modelling'],['Collaborators','<a href="https://rooyi.github.io">Renn Su</a>'],['3D scans','<a href="https://sketchfab.com/britishmuseum">The British Museum</a>, CC BY-NC-SA 4.0']],
+ rows:[ // one row per line; every row fills the card's width. Numbers are width / height.
+  [['yt','02T4-zhdtDo','Exhibition Match on the LED cube, seen from the corner']],
+  [['img','show/room-night.jpg',4/3,'The cube glowing red in a dark room, with a wall-sized screen of the artifacts as an audience'],['img','show/room-day.jpg',4/3,'The audience of artifacts on the wall screen at left and the cube at right, in daylight']],
+  [['yt','YhfkjXWcLLk','Walking around the cube'],['yt','_ie5GCmvXn0','Scarab against Septimius Severus']],
+  [['img','show/presenting.jpg',1800/1013,'Presenting the piece beside the cube, with a collaborator joining by video call on a tablet'],['img','show/mewing.jpg',4/3,'Two people mewing in front of the cube, one of them on a tablet']],
+  [['yt','YaRVybYNOMo','The wall screen and the cube by day'],['yt','uwEaVu_V7-E','The cube and the wall screen at night']],
+  [['yt','8Pw7CGuj-GA','Visitors between the cube and the wall screen']]]},
+{id:'lion',t:'Lion Dance',m:'',src:'img/lion.webp',alt:'Daisy in lion dance trousers, hugging a black lion head',
+ w:[9.5,38,13.6,-5],p:[17,24,12.4,-5],
+ b:['When I’m not building agents, I’m lion dancing!','I’ve been a member of <a href="https://www.instagram.com/stanfordliondance/">Stanford Lion Dance</a> since 2021, and was even co-president of it for two years. I do everything from being in the lion, to instruments, to even choreographing. Check out some of our performances below!'],
+ rows:[[['yt','LGNBM-87yac','Stanford Lion Dance, Breaking Ground 2026']],
+  [['yt','pQVwEUC37BM','Stanford Lion Dance, Hipnotized 2026'],['yt','bSizcHftN1Q','Lion Dance with Stanford Chang Le Dance']]]},
+{id:'hoop',t:'Oh No, Eated',m:'Embroidery',src:'img/hoop.webp',alt:'Embroidery hoop with a red one-toothed creature and the words Oh No Eated',
+ w:[11.5,80,13.6,8],p:[86,34,12.5,8],b:['Sometimes my digestion is not ideal.'],d:[['Tools and materials','Red and black embroidery thread, cloth, embroidery hoop']]},
+{id:'plate',t:'Oh No, Eated',m:'Plate',src:'img/plate.webp',alt:'White plate painted in blue with the same creature and the words Oh No Eated',
+ w:[27,85,12.5,-9],p:[14,68,12.5,-9],b:['Sometimes my digestion is not ideal.'],d:[['Tools and materials','Clay, clear and blue glaze']]},
+{id:'rat',t:'Rat Gatherer',m:'',src:'img/rat.webp',alt:'Digital drawing of a round grey rat with a long nose and startled eyes',
+ w:[37.5,9.5,11,-6],p:[49,32,9.5,5],b:[],game:'rat-gatherer/index.html'}];
+const TILT=[-2,1.5,-1,2,-1.5,1,-2,1.5,-1];
+let st={};
+st.pos=st.pos||{};
+const save=()=>{};
+const tall=()=>innerWidth/innerHeight<=.9,key=()=>tall()?'p':'w';
+let cur=0,z=10;
+const letters=()=>{let i=0;const a=st.let||'filled',b=a==='filled'?'outline':'filled';h1.innerHTML=['daisy','wang'].map(w=>'<span>'+[...w].map(l=>`<i style="transform:rotate(${TILT[i++]}deg)"><img src="img/${a}-${l}.webp" alt=""><img src="img/${b}-${l}.webp" alt=""></i>`).join('')+'</span>').join('')};
+const place=(e,v)=>{e.style.left=v[0]+'%';e.style.top=v[1]+'%';e.style.width=`calc(var(--u)*${v[2]})`;e.style.setProperty('--r',v[3]+'deg')};
+const val=p=>st.pos[key()+p.id]||p[key()];
+const layout=()=>P.forEach(p=>place(p.el,val(p)));
+const SITE=window.ART_SITE??/\.github\.io$/.test(location.hostname);
+const POSTER=['02T4-zhdtDo','YhfkjXWcLLk','_ie5GCmvXn0','YaRVybYNOMo','8Pw7CGuj-GA','uwEaVu_V7-E'];
+const video=(id,t)=>SITE?`<iframe style="--a:1.7778" src="https://www.youtube-nocookie.com/embed/${id}?rel=0" title="${t}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:`<a style="--a:1.7778${POSTER.includes(id)?`;background-image:url(show/${id}.webp)`:''}" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener" aria-label="Watch on YouTube: ${t}">${POSTER.includes(id)?'':`<span>${t}</span>`}</a>`;
+const cell=x=>x[0]==='yt'?video(x[1],x[2]):`<img style="--a:${x[2]}" src="${x[1]}" alt="${x[3]}" loading="lazy">`;
+const open=i=>{cur=(i+P.length)%P.length;const p=P[cur];$('di').src=p.src;$('di').alt=p.alt;$('dt').textContent=p.t;$('dm').textContent=p.m;
+ $('db').innerHTML=p.b.map(x=>`<p>${x}</p>`).join('')+(p.game?'<p class="thumbs">Drag to move. Tap with a second finger to dash. It’s bigger if you turn your phone sideways.</p>':'')+(p.d?`<dl>${p.d.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'');
+ $('dw').innerHTML=p.game?`<iframe class="play" src="${p.game}" title="${p.t}, the game" allow="autoplay"></iframe>`:p.rows?p.rows.map(r=>`<div class="row">${r.map(cell).join('')}</div>`).join(''):'';
+ $('card').classList.toggle('solo',!!p.game);document.querySelector('.pic').hidden=!!p.game;
+ if(!$('dlg').open)$('dlg').showModal();$('card').scrollTop=0;$('dt').focus({preventScroll:true})};
+$('dlg').addEventListener('close',()=>{if(!$('dlg').open)$('dw').innerHTML=''}); // stops videos and the game
+addEventListener('message',e=>{const f=$('dw').querySelector('.play');if(f&&e.source===f.contentWindow&&e.data==='close-card')$('dlg').close()});
+P.forEach((p,i)=>{const e=document.createElement('button');e.className='cut';e.id='c-'+p.id;e.setAttribute('aria-label',p.t+(p.m?', '+p.m.toLowerCase():'')+', open');e.innerHTML=`<img src="${p.src}" alt="" draggable="false"><b>${p.t}</b>`;p.el=e;wall.append(e);
+ let s=null,moved=false;
+ e.addEventListener('pointerdown',v=>{if(v.button)return;const q=val(p);s={x:v.clientX,y:v.clientY,q};moved=false;e.setPointerCapture(v.pointerId);e.style.zIndex=++z});
+ e.addEventListener('pointermove',v=>{if(!s)return;const dx=v.clientX-s.x,dy=v.clientY-s.y;if(!moved&&Math.hypot(dx,dy)<6)return;moved=true;e.classList.add('drag');
+  const c=(n)=>Math.round(Math.max(2,Math.min(98,n))*10)/10;st.pos[key()+p.id]=[c(s.q[0]+dx/wall.clientWidth*100),c(s.q[1]+dy/wall.clientHeight*100),s.q[2],s.q[3]];place(e,val(p))});
+ const up=()=>{if(s&&moved)save();s=null;e.classList.remove('drag')};
+ e.addEventListener('pointerup',up);e.addEventListener('pointercancel',up);
+ e.addEventListener('click',v=>{if(moved){moved=false;v.preventDefault();return}open(i)})});
+$('cl').onclick=()=>$('dlg').close();$('dlg').addEventListener('click',v=>{if(v.target===$('dlg')&&!P[cur].game)$('dlg').close()});
+$('prev').onclick=()=>open(cur-1);$('next').onclick=()=>open(cur+1);
+$('dlg').addEventListener('keydown',v=>{if(P[cur].game)return;if(v.key==='ArrowRight')open(cur+1);if(v.key==='ArrowLeft')open(cur-1)});
+window.catPos=()=>st.pos[key()+'cat'];window.setCatPos=v=>{st.pos[key()+'cat']=v;save()};
+letters();layout();addEventListener('resize',layout);
+}</script>
+<style>
+.fish{position:absolute;border:0;padding:0;background:none;cursor:grab;touch-action:none;width:calc(var(--u)*8.6);transform:translate(-50%,-50%);z-index:600;-webkit-user-select:none;user-select:none;transition:left .12s linear,top .12s linear}
+.fish::before{content:"";position:absolute;inset:-8px}
+.fish img{display:block;width:100%;pointer-events:none;transform:scaleX(var(--f,1));animation:swim 2.6s ease-in-out infinite;animation-delay:var(--d)}
+.fish.drag{cursor:grabbing;transition:none;z-index:620}
+.fish.scared img{animation:panic .16s linear infinite}
+.fish.gone{visibility:hidden}
+@keyframes swim{0%,100%{rotate:-4deg;translate:0 0}50%{rotate:4deg;translate:0 -5px}}
+@keyframes panic{0%,100%{rotate:-7deg}50%{rotate:7deg}}
+#cat{position:absolute;transform:translate(-50%,-50%);aspect-ratio:1012/680;pointer-events:none;z-index:500}
+#cat .in{position:absolute;inset:0;transform-origin:39.5% 86%}
+#cat .in img{position:absolute;left:0;top:0;width:100%;height:100%}
+#cat .in .pu{height:auto;transition:transform .12s ease-out}
+#cat .hit{position:absolute;left:16%;top:2%;width:47%;height:82%;border:0;padding:0;background:none;cursor:pointer;touch-action:none;pointer-events:auto;border-radius:45%}
+#cat .n{position:absolute;left:39.5%;top:88%;transform:translateX(-50%);margin:0;white-space:nowrap;font:400 calc(var(--u)*2.2)/1 Litoff,monospace;color:var(--tape)}
+#burp{position:absolute;left:39.5%;top:-2%;font:400 calc(var(--u)*7)/1 Litoff,monospace;color:var(--tape);opacity:0;white-space:nowrap}
+</style>
+<script type="module">{
+// ---- Oh No Eated: drag (or click) fish into the cat. Everyone on the page shares the same fish. ----
+const FISH=4,CAP=4,wall=document.getElementById('wall'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const HOME={w:[[47,87],[60,8],[23,64],[77,47]],p:[[47,12],[62,68],[14,83],[86,95]]};
+const view=()=>innerWidth/innerHeight<=.9?'p':'w',wait=t=>new Promise(r=>setTimeout(r,calm?Math.min(t,500):t));
+const fresh=()=>({n:0,f:Array.from({length:FISH},()=>({x:-1,y:-1,e:false}))}); // x,y as % of the wall, -1 = its starting spot
+const el=(t,c,h='')=>{const e=document.createElement(t);if(c)e.className=c;e.innerHTML=h;return e};
+
+const cat=el('div','',`<div class="in"><img class="body" alt=""><img class="pu" alt="" src="cat/pupil0.webp"><img class="pu" alt="" src="cat/pupil1.webp"><img class="face" alt=""><span id="burp" aria-hidden="true">BURP</span></div><p class="n" aria-live="polite"></p>`);
+cat.id='cat';const hit=el('button','hit');hit.setAttribute('aria-label','A hungry cat holding a sign that says Feed me');cat.append(hit);wall.append(cat);
+const inn=cat.querySelector('.in'),bodyI=cat.querySelector('.body'),faceI=cat.querySelector('.face'),pus=[...cat.querySelectorAll('.pu')],num=cat.querySelector('.n'),burpT=document.getElementById('burp');
+const pre=[...Array(9).keys()].map(k=>'body'+k).concat('feed','open','eated').map(n=>{const i=new Image;i.src=`cat/${n}.webp`;return i});
+inn.append(...pus); // pupils sit on top of the face
+pus.forEach((p,i)=>{p.style.width=['4.07%','3.52%'][i];p.style.left=['26.17%','49.1%'][i];p.style.top=['11.6%','13.1%'][i]});
+burpT.remove();cat.append(burpT);
+
+let belly=0,face='';
+const setFace=f=>{if(f!==face){face=f;faceI.src=`cat/${f}.webp`}};
+const setBelly=k=>{belly=k;bodyI.src=`cat/body${k}.webp`;inn.style.translate=`0 ${-36*k/8/340*100}%`};
+const mouth=()=>{const r=cat.getBoundingClientRect(),w=wall.getBoundingClientRect();return{x:r.left-w.left+r.width*.3965,y:r.top-w.top+r.height*(.275-36*belly/8/340),w:r.width}};
+const inBelly=(x,y)=>{const m=mouth();return Math.hypot((x-m.x)/(m.w*.24),(y-m.y-m.w*.13)/(m.w*.32))<1};
+const anim=(e,k,o)=>calm?null:e.animate(k,o);
+const boing=(a=1,ms=480)=>anim(inn,[{scale:'1 1'},{scale:`${1+.09*a} ${1-.08*a}`},{scale:`${1-.05*a} ${1+.05*a}`},{scale:'1.02 .985'},{scale:'1 1'}],{duration:ms,easing:'ease-out'});
+
+// ---- fish ----
+const fish=HOME.w.map((_,i)=>{const e=el('button','fish','<img src="cat/fish.webp" alt="" draggable="false">');e.setAttribute('aria-label','Feed this fish to the cat');e.style.setProperty('--d',-i*.37+'s');e.style.setProperty('--f',i%3===1?-1:1);wall.append(e);return{e,i,held:false,eaten:false}});
+const spot=i=>{const f=data.f[i];return f.x<0?HOME[view()][i]:[f.x,f.y]};
+const place=(k,p)=>{k.e.style.left=p[0]+'%';k.e.style.top=p[1]+'%'};
+const centre=k=>({x:parseFloat(k.e.style.left)/100*wall.clientWidth,y:parseFloat(k.e.style.top)/100*wall.clientHeight});
+let look=null,lookT=0;
+const stare=(x,y)=>{const r=cat.getBoundingClientRect(),w=wall.getBoundingClientRect();[[.2817,.142],[.5085,.158]].forEach(([a,b],i)=>{const dx=x-(r.left-w.left+r.width*a),dy=y-(r.top-w.top+r.height*b),d=Math.hypot(dx,dy)||1,s=Math.min(1,d/(r.width*.25));pus[i].style.transform=`translate(${dx/d*s*r.width*.036}px,${dy/d*s*r.width*.014}px)`})};
+
+// ---- shared data. On the real site this is playhtml; anywhere else it is just this browser. ----
+let data=fresh(),store,mine=false;
+const local=()=>{const K='oh-no-eated';let d=fresh();try{const s=JSON.parse(localStorage.getItem(K));if(s&&s.f&&s.f.length===FISH)d=s}catch(e){}let cb=()=>{};return{get:()=>d,set:f=>{f(d);try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}cb(d)},on:f=>cb=f}};
+const P=window.ART_PLAY||(/\.github\.io$/.test(location.hostname)?{}:null);
+const live=async()=>{const{playhtml}=await import('./play/playhtml.browser.js');
+ await playhtml.init({room:'art-wall',cursors:{enabled:true,enableChat:false},...P});await playhtml.ready;
+ const c=playhtml.createPageData('oh-no-eated',fresh());return{get:()=>c.getData(),set:f=>c.setData(f),on:f=>c.onUpdate(f)}};
+
+const count=()=>data.f.filter(f=>f.e).length;
+const landed=()=>fish.filter(k=>k.eaten&&k.e.classList.contains('gone')).length,size=n=>Math.min(8,n*2); // nine belly drawings, two steps per fish
+const label=()=>num.textContent=data.n?`${data.n} FISH EATED`:'';
+let tok=0;
+async function chew(){const t=++tok;
+ for(let i=0;i<5;i++){setFace('open');await wait(165);if(t!==tok)return;setFace('feed');await wait(175);if(t!==tok)return}
+ const to=size(landed());setFace('eated');label();boing(1,900);if(belly<to-1){setBelly(to-1);await wait(170);if(t!==tok)return}setBelly(to);
+ if(landed()<CAP){await wait(2600);if(t===tok)setFace('feed');return}
+ for(let i=0;i<4;i++){await wait(640);if(t!==tok)return;boing(.6+i*.45,600)}
+ await wait(420);
+ if(mine){mine=false;reset()}else setTimeout(()=>count()>=CAP&&reset(),4000+Math.random()*3000)}
+const reset=()=>store.set(d=>{for(const f of d.f){f.x=-1;f.y=-1;f.e=false}});
+async function swallow(k){const a=centre(k),m=mouth(),h=Math.min(a.y,m.y)-Math.max(30,Math.abs(a.x-m.x)*.28);k.eaten=true;k.e.classList.remove('scared');setFace('open');tok++;
+ const far=Math.hypot(a.x-m.x,a.y-m.y)>m.w*.3,dx=m.x-a.x,dy=m.y-a.y;
+ const go=anim(k.e,[{translate:'0 0',scale:1,rotate:'0deg'},...(far?[{translate:`${dx*.55}px ${h-a.y}px`,scale:.9,rotate:(dx>0?1:-1)*200+'deg',easing:'ease-in'}]:[]),{translate:`${dx}px ${dy}px`,scale:.16,rotate:(dx>0?1:-1)*(far?360:70)+'deg'}],{duration:far?600:240,easing:'ease-out'});
+ if(go)await go.finished.catch(()=>{});if(!k.eaten)return;k.e.classList.add('gone');chew()}
+async function burp(ks){const t=++tok;setFace('open');boing(1.6);const m=mouth();
+ anim(burpT,[{opacity:0,transform:'translate(-50%,0) scale(.3) rotate(-10deg)'},{opacity:1,transform:'translate(-50%,-70%) scale(1.1) rotate(-7deg)',offset:.2},{opacity:1,transform:'translate(-50%,-90%) scale(1) rotate(-7deg)',offset:.75},{opacity:0,transform:'translate(-50%,-130%) scale(1) rotate(-7deg)'}],{duration:2500});
+ ks.forEach((k,j)=>{const p=spot(k.i);k.eaten=false;k.e.style.transition='none';place(k,p);const a=centre(k),dx=m.x-a.x,dy=m.y-a.y;
+  anim(k.e,[{translate:`${dx}px ${dy}px`,scale:.16,rotate:'0deg',easing:'ease-out'},{translate:`${dx*.45}px ${Math.min(0,dy)-wall.clientHeight*.12}px`,scale:1.15,rotate:'400deg',easing:'ease-in'},{translate:'0 0',scale:1,rotate:'720deg'}],{duration:1800+j*60,delay:j*110,fill:'backwards'});
+  k.e.classList.remove('gone');setTimeout(()=>k.e.style.transition='',60)});
+ for(let b=belly;b>0;b--){setBelly(b-1);await wait(195)}
+ await wait(500);if(t===tok){setBelly(size(landed()));setFace('feed')}}
+
+function render(d,first){data=JSON.parse(JSON.stringify(d));const out=[];
+ fish.forEach(k=>{const f=data.f[k.i];
+  if(f.e&&!k.eaten){if(first){k.eaten=true;k.e.classList.add('gone')}else{k.held=false;k.e.classList.remove('drag');swallow(k)}}
+  else if(!f.e&&k.eaten)out.push(k);
+  else if(!f.e&&!k.held){const p=spot(k.i),was=k.e.style.left;place(k,p);if(f.x>=0&&was&&parseFloat(was)!==p[0]){k.e.style.setProperty('--f',p[0]<parseFloat(was)?1:-1);if(!first)near(k)}}});
+ if(out.length)burp(out);
+ if(first){setBelly(size(count()));setFace('feed');label();if(count()>=CAP)setTimeout(()=>count()>=CAP&&reset(),P?9000:600)}}
+// a moving fish makes him stare, and open wide when it gets close
+function near(k){const c=centre(k),m=mouth(),d=Math.hypot(c.x-m.x,c.y-m.y);look=c;lookT=performance.now();stare(c.x,c.y);
+ const close=d<m.w*.46;k.e.classList.toggle('scared',close);if(face==='feed'&&close)setFace('open');else if(face==='open'&&!close&&!fish.some(f=>f.e.classList.contains('scared')))setFace('feed');
+ clearTimeout(k.t);k.t=setTimeout(()=>{if(!k.held){k.e.classList.remove('scared');if(face==='open'&&!fish.some(f=>f.eaten&&!f.e.classList.contains('gone')))setFace('feed')}},900)}
+const feed=i=>{if(data.f[i].e)return;if(count()>=CAP){boing(.6);store.set(d=>{d.f[i].x=-1;d.f[i].y=-1});return}let full=false;store.set(d=>{if(d.f[i].e)return;d.f[i].e=true;d.n++;full=d.f.filter(f=>f.e).length>=CAP});if(full)mine=true};
+
+function start(){store.on(d=>render(d));render(store.get(),true);
+ fish.forEach(k=>{let s=null,moved=false,last=0;const e=k.e;
+  e.addEventListener('pointerdown',v=>{if(v.button||k.eaten)return;s={x:v.clientX,y:v.clientY,c:centre(k)};moved=false;e.setPointerCapture(v.pointerId)});
+  e.addEventListener('pointermove',v=>{if(!s||k.eaten)return;const dx=v.clientX-s.x,dy=v.clientY-s.y;if(!moved&&Math.hypot(dx,dy)<6)return;if(!moved){moved=k.held=true;e.classList.add('drag')}
+   const p=[Math.max(3,Math.min(97,(s.c.x+dx)/wall.clientWidth*100)),Math.max(3,Math.min(97,(s.c.y+dy)/wall.clientHeight*100))];
+   if(Math.abs(v.movementX)>1)e.style.setProperty('--f',v.movementX<0?1:-1);place(k,p);near(k);
+   const now=performance.now();if(now-last>70){last=now;store.set(d=>{d.f[k.i].x=+p[0].toFixed(1);d.f[k.i].y=+p[1].toFixed(1)})}});
+  const up=()=>{if(!s)return;s=null;if(!moved||k.eaten)return;k.held=false;e.classList.remove('drag');const c=centre(k);
+   if(inBelly(c.x,c.y))feed(k.i);else store.set(d=>{d.f[k.i].x=+parseFloat(e.style.left).toFixed(1);d.f[k.i].y=+parseFloat(e.style.top).toFixed(1)})};
+  e.addEventListener('pointerup',up);e.addEventListener('pointercancel',up);
+  e.addEventListener('click',()=>{if(moved){moved=false;return}feed(k.i)})})}
+
+// ---- the cat himself can be placed like the other cutouts; poke him and he hopes for food ----
+const HERE={w:[82,78.8,36,0],p:[59,84,34,0]};
+window.placeCat=()=>{const v=(window.catPos&&window.catPos())||HERE[view()];cat.style.left=v[0]+'%';cat.style.top=v[1]+'%';cat.style.width=`calc(var(--u)*${v[2]})`;if(store)fish.forEach(k=>!k.held&&!k.eaten&&place(k,spot(k.i)))};
+{let s=null,moved=false;
+ hit.addEventListener('pointerdown',v=>{if(v.button)return;s={x:v.clientX,y:v.clientY,l:parseFloat(cat.style.left),t:parseFloat(cat.style.top)};moved=false;hit.setPointerCapture(v.pointerId)});
+ hit.addEventListener('pointermove',v=>{if(!s||!window.setCatPos)return;const dx=v.clientX-s.x,dy=v.clientY-s.y;if(!moved&&Math.hypot(dx,dy)<6)return;moved=true;const r=n=>Math.round(Math.max(5,Math.min(95,n))*10)/10;window.setCatPos([r(s.l+dx/wall.clientWidth*100),r(s.t+dy/wall.clientHeight*100),HERE[view()][2],0]);window.placeCat()});
+ const up=()=>s=null;hit.addEventListener('pointerup',up);hit.addEventListener('pointercancel',up);
+ hit.addEventListener('click',async()=>{if(moved){moved=false;return}boing(.7);if(face==='feed'){const t=tok;setFace('open');await wait(1600);if(t===tok&&face==='open')setFace('feed')}})}
+window.catHome=()=>HERE[view()];
+addEventListener('pointermove',v=>{if(performance.now()-lookT<700)return;const w=wall.getBoundingClientRect();stare(v.clientX-w.left,v.clientY-w.top)},{passive:true});
+addEventListener('resize',window.placeCat);
+setBelly(0);setFace('feed');window.placeCat();
+if(P){try{store=await Promise.race([live(),new Promise((_,n)=>setTimeout(()=>n(new Error('playhtml is slow or down')),9000))]);document.documentElement.dataset.play='live'}catch(e){console.warn(e);store=local()}}else store=local();
+start();
+}</script>
+</body></html>

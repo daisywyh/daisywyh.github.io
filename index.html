@@ -36,7 +36,7 @@ a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}a:ho
 <h1>I’m Daisy Wang, and I build AI agents for healthcare.</h1>
 <p>I want to use AI to help people get the care they need, when they need it, so I build full-stack AI apps, multi-agent systems, and the evals that check whether they work. I learned what patients deal with by co-founding <a href="https://med.stanford.edu/biodesign/news---events/health-technology-showcase/furtle-streamlining-fertility-care-for-patients-providers-and-insurers.html">Furtle</a>, a fertility care startup, through Stanford Biodesign, and by volunteering as a Mandarin interpreter at Cardinal Free Clinics.</p>
 <p>I just finished my master’s in biomedical data science at Stanford, and I’m looking for a full-time role where I can build and test AI agents for healthcare or biology and work closely with the people who use them, starting in March 2027.</p>
-<p>When I’m not building agents, you can find me lion dancing, cooking, or making <a href="#art">something a little bit odd</a>.</p>
+<p>When I’m not building agents, you can find me lion dancing, cooking, or making <a href="art/">something a little bit odd</a>.</p>
 <p>If any of this sounds cool to you, write to me at daisywyh[at]stanford[dot]edu, or find me on <a href="https://www.linkedin.com/in/daisywyh">LinkedIn</a> and <a href="https://github.com/daisywyh">GitHub</a>!</p>
 </header>
 <main>
@@ -157,18 +157,8 @@ dl{margin:0}dl div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 
 <div class="cat"><img src="img/meow-cat.webp" width="720" height="530" loading="lazy" alt="Hand-drawn orange cat saying meow"></div>
 </div>
 
-<main id="art" hidden>
-<p><a href="#home">Back to Daisy Wang</a></p>
-<h1>I also make art about the internet.</h1>
-<h2>In progress</h2>
-<article><h3>Exhibition Match</h3><p>Thirty artifacts from the British Museum fight a 1990s arcade tournament to become the ideal mewing face. It’s designed for an LED cube.</p><p class="by">2026, generative installation</p></article>
-<article><h3>Sahur livestream</h3><p>A gilded Tung Tung Tung Sahur sits on a lotus and livestreams prayers for whoever types in their name. The bigger the gift, the more elaborate the prayer.</p><p class="by">2026, interactive piece</p></article>
-</main>
-
 <script>{
-const home=document.getElementById('home'),art=document.getElementById('art');
-const show=()=>{const a=location.hash==='#art',was=art.hidden;art.hidden=!a;home.hidden=a;if(was===a)scrollTo(0,0)};
-addEventListener('hashchange',show);show();
+if(location.hash==='#art')location.replace('art/'); // old address of the art page
 const cat=document.querySelector('.cat');
 new IntersectionObserver(([e])=>cat.classList.toggle('in',e.isIntersecting),{threshold:.5}).observe(cat);
 }</script>
